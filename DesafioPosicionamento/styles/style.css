@@ -1,66 +1,46 @@
-
-/* =========================
-   CONFIGURAÇÕES DAS IMAGENS
-   ========================= */
-
 img {
     width: 200px;
 }
 
-.fantasma {
+#fantasma {
     width: 100px;
 }
 
-
-/* =========================
-   CONTAINERS PRINCIPAIS
-   ========================= */
-
 .itens-extremidades {
     background-color: aqua;
-
     display: flex;
     justify-content: space-between;
-
     margin-bottom: 50px;
 }
 
-
-.itens-espacado {
-    background-color: aqua;
-
+.itens-espacados {
     display: flex;
+    background-color: aqua;
+    justify-content: space-around;
+    margin-bottom: 50px;
 }
-
 
 .itens-centro {
-    background-color: aqua;
-
     display: flex;
-    justify-content: space-between;
-}
+    justify-content: center;
 
-
-.itens-direita {
     background-color: aqua;
-
-    display: flex;
-    justify-content: space-between;
-
+    
     margin-bottom: 50px;
 }
 
+.itens-direita {
+    display: flex;
+    justify-content: flex-end;
 
-/* =========================
-   GRUPOS INTERNOS
-   ========================= */
+    background-color: aqua;
+
+    margin-bottom: 50px;
+}
 
 .amarelo {
     background-color: yellow;
-
-    display: flex;
 }
-
 
 .grupo-espacado {
     width: 960px;
@@ -69,13 +49,24 @@ img {
     justify-content: space-between;
 }
 
+.itens-vertical {
+    background-color: aqua;
+
+    margin-bottom: 50px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    height: 960px;
+}
 
 .grupo-menor {
     width: 340px;
 }
 
-
 .grupo-maior {
     width: 550px;
 }
 
+/* css finalizado */
