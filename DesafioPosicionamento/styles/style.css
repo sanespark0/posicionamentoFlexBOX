@@ -1,0 +1,81 @@
+
+/* =========================
+   CONFIGURAÇÕES DAS IMAGENS
+   ========================= */
+
+img {
+    width: 200px;
+}
+
+.fantasma {
+    width: 100px;
+}
+
+
+/* =========================
+   CONTAINERS PRINCIPAIS
+   ========================= */
+
+.itens-extremidades {
+    background-color: aqua;
+
+    display: flex;
+    justify-content: space-between;
+
+    margin-bottom: 50px;
+}
+
+
+.itens-espacado {
+    background-color: aqua;
+
+    display: flex;
+}
+
+
+.itens-centro {
+    background-color: aqua;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.itens-direita {
+    background-color: aqua;
+
+    display: flex;
+    justify-content: space-between;
+
+    margin-bottom: 50px;
+}
+
+
+/* =========================
+   GRUPOS INTERNOS
+   ========================= */
+
+.amarelo {
+    background-color: yellow;
+
+    display: flex;
+}
+
+
+.grupo-espacado {
+    width: 960px;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.grupo-menor {
+    width: 340px;
+}
+
+
+.grupo-maior {
+    width: 550px;
+}
+
